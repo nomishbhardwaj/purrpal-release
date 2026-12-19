@@ -1,0 +1,9 @@
+{
+ "format": 1,
+ "board": "esp32-s3-touch-amoled-2.06-purrpal",
+ "version": "2.3.0",
+ "file": "purrpal-2.3.0.bin",
+ "size": 4733520,
+ "sha256": "e169aeedd4e9609d762fdf5f12910f8c268ccf58b87cbbee23a9c54700ecb24a",
+ "notes": "Updates over Wi-Fi. Fixes: the cat repeated an error message after a failed answer; the last Settings rows were missing."
+}
