@@ -1,9 +1,9 @@
 {
  "format": 1,
  "board": "esp32-s3-touch-amoled-2.06-purrpal",
- "version": "2.3.0",
- "file": "purrpal-2.3.0.bin",
- "size": 4733520,
- "sha256": "e169aeedd4e9609d762fdf5f12910f8c268ccf58b87cbbee23a9c54700ecb24a",
- "notes": "Updates over Wi-Fi. Fixes: the cat repeated an error message after a failed answer; the last Settings rows were missing."
+ "version": "2.4.0",
+ "file": "purrpal-2.4.0.bin",
+ "size": 4809984,
+ "sha256": "aa9b41d28002a47d22359d8879cc3a864a3913a1a9ea7c7ce30afb7f5ff5e3ab",
+ "notes": "Guest Wi-Fi with a sign-in page now works, grooming shows the cat cleaning itself, Tailscale makes room during Wi-Fi set-up."
 }
