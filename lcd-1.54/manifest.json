@@ -1,0 +1,9 @@
+{
+ "format": 1,
+ "board": "esp32-s3-touch-lcd-1.54-purrpal",
+ "version": "2.4.1",
+ "file": "purrpal-2.4.1.bin",
+ "size": 3952160,
+ "sha256": "9a864cb1384f28cb69b8fc1bb200ea4ba5114cbcd586f9b30ca7eb59226c9d04",
+ "notes": "First PurrPal for the 1.54 inch LCD board."
+}
