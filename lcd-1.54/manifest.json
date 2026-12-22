@@ -1,9 +1,9 @@
 {
  "format": 1,
  "board": "esp32-s3-touch-lcd-1.54-purrpal",
- "version": "2.4.2",
- "file": "purrpal-2.4.2.bin",
- "size": 3954128,
- "sha256": "8df35407cfbc06c4f7c9d16758be363c18d0a15833c75451a13bc5b2979595b1",
- "notes": "Wi-Fi: networks are listed by kind, and open networks that encrypt (Enhanced Open) can be joined"
+ "version": "2.4.3",
+ "file": "purrpal-2.4.3.bin",
+ "size": 3956992,
+ "sha256": "be103b4a1220fd783accc11ce6a3090f8f3e0c2c721398336d1af2dbf3f6acb1",
+ "notes": "Set up the assistant and speech offline from the cat's own Wi-Fi (saved without a test)"
 }
