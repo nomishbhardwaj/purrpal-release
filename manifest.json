@@ -1,9 +1,9 @@
 {
  "format": 1,
  "board": "esp32-s3-touch-amoled-2.06-purrpal",
- "version": "2.4.1",
- "file": "purrpal-2.4.1.bin",
- "size": 4842560,
- "sha256": "48c99eabe420b13439b0f809771a58d62877d671f787dfa2f803016d44d9959e",
- "notes": "Fixes the paw-wash grooming: the cat no longer shows a third paw. Includes 2.4.0: guest Wi-Fi sign-in, new grooming, Tailscale makes room."
+ "version": "2.4.2",
+ "file": "purrpal-2.4.2.bin",
+ "size": 4844576,
+ "sha256": "c72200ad6b84c09417b14192c15d7602401ed61c5a21d273643abab240ee9f07",
+ "notes": "Wi-Fi: networks are listed by kind, and open networks that encrypt (Enhanced Open) can be joined"
 }
