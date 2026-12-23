@@ -1,11 +1,11 @@
 {
  "format": 1,
  "board": "esp32-s3-touch-amoled-2.06-purrpal",
- "version": "2.5.2",
- "file": "purrpal-2.5.2.bin",
- "size": 4805664,
- "sha256": "ca7e7f8c30355c114fca029acd98629160156c77bc8cae882eafb709a46507a2",
- "notes": "More free memory, a steadier assistant, a script-tool crash fixed; 'fs repair' rebuilds a damaged history or skills folder.",
+ "version": "2.5.3",
+ "file": "purrpal-2.5.3.bin",
+ "size": 4807168,
+ "sha256": "b445e8bbceeb71b66280a5a76b5bc158493b7b6ddc11bfe744b3690f8264f881",
+ "notes": "A sleeping cat's Zz button now says 'already asleep' (and the assistant says why); an empty care meter shows its red dot.",
  "voice_file": "purrpal-voice-7f3dc5cc.bin",
  "voice_size": 2637824,
  "voice_sha256": "7f3dc5cc56101c97144abddf16f5634a72370e10f908d998948f94d9367922d4"
