@@ -1,11 +1,11 @@
 {
  "format": 1,
  "board": "esp32-s3-touch-amoled-2.06-purrpal",
- "version": "2.5.1",
- "file": "purrpal-2.5.1.bin",
- "size": 5140608,
- "sha256": "05a4af6fe6c298d19bcd336402ca903001430c61d107e5f8cf0e13fcd7ecc520",
- "notes": "The cat's own voice is now one voice (Atom): smaller program and a 1 MB smaller voice download.",
+ "version": "2.5.2",
+ "file": "purrpal-2.5.2.bin",
+ "size": 4805664,
+ "sha256": "ca7e7f8c30355c114fca029acd98629160156c77bc8cae882eafb709a46507a2",
+ "notes": "More free memory, a steadier assistant, a script-tool crash fixed; 'fs repair' rebuilds a damaged history or skills folder.",
  "voice_file": "purrpal-voice-7f3dc5cc.bin",
  "voice_size": 2637824,
  "voice_sha256": "7f3dc5cc56101c97144abddf16f5634a72370e10f908d998948f94d9367922d4"
