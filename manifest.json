@@ -1,9 +1,12 @@
 {
  "format": 1,
  "board": "esp32-s3-touch-amoled-2.06-purrpal",
- "version": "2.4.3",
- "file": "purrpal-2.4.3.bin",
- "size": 4847440,
- "sha256": "2c2030857277b0a68c8a931140e9e860e2b7f631b7e4366fd79ed95a983e1919",
- "notes": "Set up the assistant and speech offline from the cat's own Wi-Fi (saved without a test)"
+ "version": "2.5.0",
+ "file": "purrpal-2.5.0.bin",
+ "size": 5197328,
+ "sha256": "90ddc41e6f072e4e57b8da55cb48521f2c115de760e2c8e5a7eb0cb9b00e8ff4",
+ "notes": "The cat can speak with its own voice, no cloud needed. After this update, check again and tap Get the cat's voice (3.5 MB).",
+ "voice_file": "purrpal-voice-b2098d29.bin",
+ "voice_size": 3637248,
+ "voice_sha256": "b2098d297acd26ddda46ab98f68940090589419fb0ac3a15acd1b94014d8116d"
 }
