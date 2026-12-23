@@ -1,12 +1,12 @@
 {
  "format": 1,
  "board": "esp32-s3-touch-amoled-2.06-purrpal",
- "version": "2.5.0",
- "file": "purrpal-2.5.0.bin",
- "size": 5197328,
- "sha256": "90ddc41e6f072e4e57b8da55cb48521f2c115de760e2c8e5a7eb0cb9b00e8ff4",
- "notes": "The cat can speak with its own voice, no cloud needed. After this update, check again and tap Get the cat's voice (3.5 MB).",
- "voice_file": "purrpal-voice-b2098d29.bin",
- "voice_size": 3637248,
- "voice_sha256": "b2098d297acd26ddda46ab98f68940090589419fb0ac3a15acd1b94014d8116d"
+ "version": "2.5.1",
+ "file": "purrpal-2.5.1.bin",
+ "size": 5140608,
+ "sha256": "05a4af6fe6c298d19bcd336402ca903001430c61d107e5f8cf0e13fcd7ecc520",
+ "notes": "The cat's own voice is now one voice (Atom): smaller program and a 1 MB smaller voice download.",
+ "voice_file": "purrpal-voice-7f3dc5cc.bin",
+ "voice_size": 2637824,
+ "voice_sha256": "7f3dc5cc56101c97144abddf16f5634a72370e10f908d998948f94d9367922d4"
 }
