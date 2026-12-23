@@ -1,11 +1,11 @@
 {
  "format": 1,
  "board": "esp32-s3-touch-amoled-2.06-purrpal",
- "version": "2.5.3",
- "file": "purrpal-2.5.3.bin",
- "size": 4807168,
- "sha256": "b445e8bbceeb71b66280a5a76b5bc158493b7b6ddc11bfe744b3690f8264f881",
- "notes": "A sleeping cat's Zz button now says 'already asleep' (and the assistant says why); an empty care meter shows its red dot.",
+ "version": "2.5.4",
+ "file": "purrpal-2.5.4.bin",
+ "size": 4813776,
+ "sha256": "e3dbce9ecbebaff71eadca9855d588dd3866b85420a04e2549b69d795ab31f8b",
+ "notes": "Set-up help: the cat walks you through Wi-Fi, assistant and speech with your phone (Settings > Network, or say 'help me set up').",
  "voice_file": "purrpal-voice-7f3dc5cc.bin",
  "voice_size": 2637824,
  "voice_sha256": "7f3dc5cc56101c97144abddf16f5634a72370e10f908d998948f94d9367922d4"
