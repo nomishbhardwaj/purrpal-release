@@ -1,13 +1,11 @@
 PurrPal voice files (purrpal-voice-*.bin)
 
-The voice file is a pack of four files, read by the cat's on-device speech:
+The voice file is a pack of two files, read by the cat's on-device speech (since 2.5.1):
 
-  lexicon.nvl, inflect_atom_v3_f32.gguf, inflect_atom_v3_q4_0.gguf
+  lexicon.nvl, inflect_atom_v3_f32.gguf
       from Inflect Atom v3 (GGUF), https://huggingface.co/remixerdec/Inflect-Atom-v3-GGUF, revision f49dbc24
-  chotu_q4_0.gguf (and the same lexicon.nvl)
-      from Chotu-TTS v0.3 (GGUF), https://huggingface.co/remixerdec/Chotu-TTS-v0.3-GGUF, revision e870fd3f
 
-Both are published under the Apache License, Version 2.0. The files are unchanged; they are only packed together
+It is published under the Apache License, Version 2.0. The files are unchanged; they are only packed together
 (a 4 KB index with a CRC per file is put in front of them). The full licence text follows.
 
 ------------------------------------------------------------------------------------------------------------------
