@@ -1,11 +1,11 @@
 {
  "format": 1,
  "board": "esp32-s3-touch-amoled-2.06-purrpal",
- "version": "2.5.4",
- "file": "purrpal-2.5.4.bin",
- "size": 4813776,
- "sha256": "e3dbce9ecbebaff71eadca9855d588dd3866b85420a04e2549b69d795ab31f8b",
- "notes": "Set-up help: the cat walks you through Wi-Fi, assistant and speech with your phone (Settings > Network, or say 'help me set up').",
+ "version": "2.5.5",
+ "file": "purrpal-2.5.5.bin",
+ "size": 4814080,
+ "sha256": "cf4d71476b69b0153a8ce8a3a367a0add9930f22082583465cfc3811bd621f85",
+ "notes": "Fix: a cat with its Wi-Fi and assistant saved no longer opens set-up help at every start without Wi-Fi.",
  "voice_file": "purrpal-voice-7f3dc5cc.bin",
  "voice_size": 2637824,
  "voice_sha256": "7f3dc5cc56101c97144abddf16f5634a72370e10f908d998948f94d9367922d4"
