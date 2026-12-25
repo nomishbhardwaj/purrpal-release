@@ -1,11 +1,11 @@
 {
  "format": 1,
  "board": "esp32-s3-touch-amoled-2.06-purrpal",
- "version": "2.5.5",
- "file": "purrpal-2.5.5.bin",
- "size": 4814080,
- "sha256": "cf4d71476b69b0153a8ce8a3a367a0add9930f22082583465cfc3811bd621f85",
- "notes": "Fix: a cat with its Wi-Fi and assistant saved no longer opens set-up help at every start without Wi-Fi.",
+ "version": "2.6.0",
+ "file": "purrpal-2.6.0.bin",
+ "size": 4915280,
+ "sha256": "3176c7513a89ef524a778cb4e2d3e4c0855f87461daa2453b53f6a81223b01a3",
+ "notes": "Happy holidays! Your cat wears a Santa hat until 7 January and meows ten carols: say 'sing me a carol'.",
  "voice_file": "purrpal-voice-7f3dc5cc.bin",
  "voice_size": 2637824,
  "voice_sha256": "7f3dc5cc56101c97144abddf16f5634a72370e10f908d998948f94d9367922d4"
